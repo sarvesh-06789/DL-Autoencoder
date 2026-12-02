@@ -150,8 +150,8 @@ def visualize_denoising(model, loader, num_images=10):
     noisy_images = noisy_images.cpu().numpy()
     outputs = outputs.cpu().numpy()
 
-    print('Name: Surya Prakash B')
-    print('Register Number: 212224230281')
+    print('Name: SHARVESHWARAN M')
+    print('Register Number: 212224240150')
     plt.figure(figsize=(18, 6))
 
     for i in range(num_images):
@@ -187,22 +187,20 @@ visualize_denoising(model, test_loader)
 
 ### Model Summary
 
-<img width="663" height="391" alt="image" src="https://github.com/user-attachments/assets/5b2e4711-69ea-4153-8dc9-4618a690c86f" />
+<img width="816" height="577" alt="image" src="https://github.com/user-attachments/assets/5341ba9d-4431-4e01-bab7-dc2d9b641817" />
 
 ### Training loss
 
 
-<img width="493" height="125" alt="image" src="https://github.com/user-attachments/assets/752021bd-5c8b-4c27-870e-27ae7a4f34bf" />
+<img width="432" height="167" alt="image" src="https://github.com/user-attachments/assets/b641482e-56d0-4124-9d97-8d74c92c3af3" />
 
 
 
 ## Original vs Noisy Vs Reconstructed Image
 
 
-<img width="1723" height="31" alt="image" src="https://github.com/user-attachments/assets/ee0250d1-9c65-411a-bac7-c65a56a625f4" />
+<img width="1565" height="526" alt="image" src="https://github.com/user-attachments/assets/49907615-cac2-4a90-a8fd-9c245382d903" />
 
-
-<img width="1789" height="589" alt="image" src="https://github.com/user-attachments/assets/87d1186e-179c-4d79-8182-89c9b19dd4bd" />
 
 ## RESULT
 
